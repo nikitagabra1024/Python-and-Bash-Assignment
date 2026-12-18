@@ -1,0 +1,3 @@
+Hello! Welcome to Python File Handling.
+This is my DevOps Assignment 2.
+Python makes file handling easy.
